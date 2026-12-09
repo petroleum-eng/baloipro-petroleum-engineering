@@ -1,4 +1,5 @@
 # Baloipro Petroleum – Free Petroleum Engineering Software
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=petroleum-eng.baloipro-petroleum-engineering-release&left_text=Visitors&left_color=%231d5101&right_color=%231ab517)
 
 **Practical Engineering. Smart Automation. Better Production Workflows.**
 
