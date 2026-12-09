@@ -60,7 +60,7 @@ Additional engineering utilities, analysis capabilities and automation features 
 
 ---
 
-## 👨‍💻 Engineering Background & Philosophy
+## 👨‍💻 Engineering Background & Development Philosophy
 
 Baloipro is developed from a practical petroleum engineering and production technology perspective.
 
@@ -76,7 +76,7 @@ The aim is to bridge the gap between engineering knowledge and practical softwar
 
 **Engineering should not only be about understanding problems. It should also be about developing smarter ways to solve them.**
 
-Baloipro is an independent community-oriented project and does not represent or imply endorsement by any employer, operator, software vendor or third-party organization.
+Baloipro is an independent community-oriented project. It does not represent or imply endorsement by any employer, operator, software vendor or third-party organization.
 
 ---
 
@@ -120,7 +120,7 @@ No need to manually run C++ scripts or configure a development environment to ge
 
 ### Official Download
 
-**[DOWNLOAD BALOIPRO – GITHUB RELEASES](https://github.com/petrotopic/baloipro-petroleum-engineering/releases)**
+**[DOWNLOAD BALOIPRO – GITHUB RELEASES](https://github.com/petroleum-eng/baloipro-petroleum-engineering/releases)**
 
 Always obtain Baloipro from the official GitHub Releases page.
 
@@ -128,7 +128,7 @@ Always obtain Baloipro from the official GitHub Releases page.
 
 ## 🛠️ Installation & Getting Started
 
-1. Visit the official GitHub Releases page.
+1. Visit the official [Baloipro GitHub Releases](https://github.com/petroleum-eng/baloipro-petroleum-engineering/releases) page.
 2. Download `baloipro.exe` or `baloipro.zip`.
 3. If downloading the ZIP package, extract its contents to your preferred folder.
 4. Launch `baloipro.exe`.
@@ -226,6 +226,6 @@ The project is shared freely with the engineering community to encourage learnin
 
 **Practical Engineering. Smart Automation. Better Production Workflows.**
 
-[Download Baloipro](https://github.com/petrotopic/baloipro-petroleum-engineering/releases) | [Explore Repository](https://github.com/petrotopic/baloipro-petroleum-engineering)
+[Download Baloipro](https://github.com/petroleum-eng/baloipro-petroleum-engineering/releases) | [Explore Repository](https://github.com/petroleum-eng/baloipro-petroleum-engineering)
 
 *An independent, free-to-use petroleum engineering community project.*
